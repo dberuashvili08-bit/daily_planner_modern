@@ -1,0 +1,108 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  background: linear-gradient(135deg, #dff9fb, #c7ecee);
+  color: #2f3640;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+header {
+  background: #0984e3;
+  color: white;
+  width: 100%;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 1.8rem;
+  font-weight: bold;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+main {
+  width: 95%;
+  max-width: 900px;
+  margin-top: 30px;
+}
+.task-form {
+  display: flex;
+  flex-direction: column;
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+  gap: 12px;
+}
+.task-form input,
+.task-form textarea {
+  padding: 12px;
+  border: 2px solid #74b9ff;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+.task-form button {
+  background: #00b894;
+  color: white;
+  border: none;
+  padding: 12px;
+  font-size: 1.1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.task-form button:hover {
+  background: #019875;
+  transform: scale(1.02);
+}
+.task-list {
+  margin-top: 25px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 15px;
+}
+.task {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  animation: fadeIn 0.4s ease;
+}
+.task h3 {
+  margin: 0 0 8px 0;
+  color: #0984e3;
+}
+.task p {
+  margin: 0 0 10px 0;
+  font-size: 0.95rem;
+}
+.task button {
+  align-self: flex-end;
+  background: #d63031;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.task button:hover {
+  background: #b71c1c;
+  transform: scale(1.05);
+}
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(10px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+@media (max-width: 600px) {
+  header {
+    font-size: 1.4rem;
+  }
+  .task-form button {
+    font-size: 1rem;
+  }
+}
